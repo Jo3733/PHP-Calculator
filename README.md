@@ -75,4 +75,3 @@ The main goal was to strengthen my understanding of PHP fundamentals and apply p
 
 **Author:** Aidar  
 **Project:** PHP Calculator  
-**Status:** Completed – Learning Project
